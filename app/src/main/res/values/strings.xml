@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">MLT Pathshala</string>
+    <string name="auth_brand_tagline">Medical Laboratory Technology Academy</string>
+    <string name="auth_tab_sign_in">Sign In</string>
+    <string name="auth_tab_sign_up">Sign Up</string>
+    <string name="auth_welcome_title">Welcome back</string>
+    <string name="auth_welcome_subtitle">Sign in to continue your MLT lectures, PYQs, and notes.</string>
+    <string name="auth_signup_title">Create your account</string>
+    <string name="auth_signup_subtitle">Set up your student profile to start learning.</string>
+    <string name="auth_continue_google">Continue with Google</string>
+    <string name="auth_continue_apple">Continue with Apple</string>
+    <string name="auth_or_email">or continue with email</string>
+    <string name="auth_or_details">or sign up with your details</string>
+    <string name="auth_email_label">Email Address</string>
+    <string name="auth_email_optional_label">Email Address (Optional)</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_full_name_label">Full Name</string>
+    <string name="auth_mobile_label">Mobile Number</string>
+    <string name="auth_state_label">State</string>
+    <string name="auth_city_label">City</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_sign_in_cta">Sign In with Email</string>
+    <string name="auth_sign_up_cta">Create Account</string>
+    <string name="auth_otp_title">Verify Mobile Number</string>
+    <string name="auth_otp_cta">Verify &amp; Continue</string>
+    <string name="cd_google_logo">Google logo</string>
+    <string name="cd_apple_logo">Apple logo</string>
+    <string name="cd_brand_logo">MLT Pathshala logo</string>
+    <string name="cd_email_icon">Email icon</string>
+    <string name="cd_password_icon">Password icon</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_person_icon">Full name icon</string>
+    <string name="cd_phone_icon">Mobile number icon</string>
+    <string name="cd_state_icon">State icon</string>
+    <string name="cd_city_icon">City icon</string>
+</resources>
